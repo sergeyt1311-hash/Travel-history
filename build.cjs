@@ -1,0 +1,6 @@
+const fs=require('fs'), countries=Object.fromEntries(require('world-countries').map(c=>[c.cca2,[c.name.common,c.region=='Americas'?c.subregion=='South America'?'South America':'North America':c.region=='Antarctic'?'Antarctica':c.region,c.ccn3]]))
+const cities=require('cities.json').filter(c=>countries[c.country]).map(c=>[c.name,c.country,+c.lng,+c.lat])
+fs.writeFileSync('places.js','const countries='+JSON.stringify(countries)+',cities='+JSON.stringify(cities))
+require('esbuild').buildSync({entryPoints:['main.js'],bundle:true,minify:true,outfile:'atlas.js'})
+const facts=Object.fromEntries(require('world-countries').map(c=>[c.cca2,{flag:c.flag,region:c.subregion||c.region,capital:c.capital.join(', '),languages:Object.values(c.languages).join(', '),money:Object.values(c.currencies).map(x=>x.name).join(', '),area:c.area,center:c.latlng}]))
+fs.appendFileSync('places.js',';const facts='+JSON.stringify(facts))
