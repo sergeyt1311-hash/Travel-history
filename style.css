@@ -74,3 +74,90 @@ article{z-index:2;top:0;background:linear-gradient(#070f19 92%,transparent);padd
 .atlasModes{display:flex;flex-wrap:wrap;gap:5px 14px;justify-content:flex-end}.atlasModes button{font-size:12px}#undoCountries{color:var(--gold)}footer{height:auto;min-height:78px;flex-wrap:wrap;padding:12px 0}
 @media(max-width:850px){footer{min-height:86px}}
 #stats strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Landing and journal navigation */
+.headerActions,#steps{display:flex;align-items:center;gap:12px}
+#menu{display:none}
+#start span{font:20px/1 D}
+#earth{isolation:isolate}
+#earth:before{content:'';position:absolute;inset:-2%;border-radius:50%;background:radial-gradient(circle,#296da650 52%,#438ac825 60%,transparent 70%);z-index:-1}
+canvas{border-radius:50%;mask-image:radial-gradient(circle,#000 67.8%,transparent 70.5%)}
+.hero{min-width:0}
+h1{font-size:clamp(62px,6.85vw,124px);margin:24px 0 22px;line-height:1.06}
+.intro{font:clamp(16px,1.19vw,20px)/1.6 D;max-width:25em;color:#c5ced9;margin:0}
+#sampleLabel{display:flex;align-items:center;gap:12px;margin:36px 0 14px;font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--gold)}
+#sampleLabel span{color:#afbfce;letter-spacing:1px}
+#sampleLabel span:before{content:'·';margin-right:12px}
+#stats{margin-top:60px}
+#sampleLabel:not([hidden])+#stats{margin-top:0}
+#stats div{font-size:15px;min-width:115px}
+#stats strong{font-size:42px;margin-bottom:4px}
+#stats small,#stats div:after{display:none}
+#journey{gap:16px;padding:0;min-height:50px;border:none;margin-top:34px}
+#journey .journeyLabel{color:#fff9eb;font:16px D}
+.peek{display:flex;align-items:center;margin-left:8px}
+.peek img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 2px #091523;object-fit:cover;margin-left:-10px}
+#journey:hover .journeyLabel{color:var(--gold)}
+#journey:hover img{transform:translateY(-2px)}
+#steps button,.controls button{width:44px;height:44px;border:1px solid #ffffff38;border-radius:50%;font-size:19px}
+#steps{gap:14px}#stepNo{color:var(--gold);font-variant-numeric:tabular-nums}
+#top{margin-left:12px}
+.reading .controls,.reading .hint{display:none}
+#location{font-size:14px}
+#trip{grid-template-rows:minmax(calc(100svh - 188px),auto) auto auto}
+.hint{font-size:13px}
+@media(min-width:851px){
+ article{top:2vh;gap:7px}
+ #earth{width:min(100%,calc(94svh - 167px))}
+ #nation{box-shadow:0 12px 48px #000a}
+}
+@media(max-width:850px){
+ header{height:70px;position:relative;z-index:9}
+ #menu{display:flex;width:42px;height:44px;margin-right:-9px}
+ .headerActions{gap:8px}
+ #start{min-height:42px;padding:10px 14px;font-size:13px}
+ #start span{font-size:17px}
+ nav.opened{display:flex;top:calc(100% - 1px);background:#0a1726;width:100%;border-block:1px solid var(--line);justify-content:space-evenly;gap:0;padding:6px 0;box-shadow:0 16px 28px #070f1980}
+ nav button{min-height:44px}
+ .hero{padding:20px 0 0}
+ .hero .kicker{display:none}
+ h1{font-size:min(13vw,7.4svh,72px);margin:0 0 12px;line-height:1.03}
+ .intro{font-size:14px;line-height:1.42;max-width:340px;margin:auto}
+ #sampleLabel{margin:19px 0 9px;justify-content:center;font-size:10px}
+ #stats{margin-top:42px}
+ #stats div,#stats div:first-child{min-width:0;padding:0 3vw;font-size:13px}
+ #stats strong{font-size:30px;margin-bottom:2px}
+ #stats strong span{font-size:12px}
+ #journey{margin:12px auto 0;min-height:43px;gap:11px}
+ #journey .journeyLabel{font-size:14px}
+ .peek img{height:30px;width:30px}
+ article{background:none;gap:7px;padding:0 0 16px}
+ .reading article{background:linear-gradient(#070f19 94%,transparent)}
+ #earth{width:min(96vw,41svh,470px)}
+ .controls{gap:8px}
+ .controls #browse{font-size:13px}
+ .hint{font-size:12px}
+ .reading #earth{width:min(90vw,34svh)}
+ #steps{gap:11px}
+ #journal{scroll-margin-top:calc(34svh + 96px)}
+ #location{margin:3px 0;font-size:12px}
+}
+@media(max-width:370px){
+ #start span,.peek{display:none}
+ .controls{gap:4px}
+ .brand svg{width:25px}
+ .brand{font-size:21px}
+}
+@media(max-height:740px) and (max-width:850px){
+ .hero{padding-top:14px}
+ .intro{font-size:13px}
+ #sampleLabel{margin:12px 0 6px}
+ #journey{margin-top:6px}
+ #earth{width:min(88vw,36svh)}
+}
+@media(max-width:850px){
+ .reading article{margin-inline:-6.818%;width:113.636%;background:linear-gradient(#070f19 92%,transparent)}
+ .hero .intro{min-height:2.84em}
+}
+#steps #browse{width:auto;border-radius:24px;font-size:14px;padding:0 15px}
+@media(max-width:450px){#steps{gap:7px}#steps #browse{font-size:12px;padding:0 9px}#top{margin-left:0}}
